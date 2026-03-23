@@ -1,0 +1,212 @@
+css
+
+
+/* ===== RESET ET BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.7;
+    color: #333;
+    background-color: #f5f7fa;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+/* ===== HEADER ===== */
+header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    text-align: center;
+    padding: 3rem 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+header .subtitle {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+/* ===== NAVIGATION ===== */
+.breadcrumb {
+    background-color: #fff;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #e1e5eb;
+}
+.breadcrumb a {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+.breadcrumb a:hover {
+    color: #764ba2;
+    text-decoration: underline;
+}
+/* ===== MAIN CONTENT ===== */
+main {
+    flex: 1;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+    width: 100%;
+}
+/* ===== SECTIONS ===== */
+section {
+    background: white;
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+section h2 {
+    color: #667eea;
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid #667eea;
+}
+section h3 {
+    color: #4a5568;
+    font-size: 1.3rem;
+    margin: 1.5rem 0 1rem;
+}
+section p {
+    margin-bottom: 1rem;
+    text-align: justify;
+}
+section ul {
+    margin: 1rem 0 1rem 2rem;
+}
+section li {
+    margin-bottom: 0.5rem;
+}
+/* ===== CARDS (Accueil) ===== */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
+.card {
+    background: linear-gradient(145deg, #ffffff 0%, #f8f9ff 100%);
+    border-radius: 16px;
+    padding: 2rem;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 2px solid transparent;
+    display: block;
+}
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(102, 126, 234, 0.25);
+    border-color: #667eea;
+}
+.card-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+.card h3 {
+    color: #667eea;
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+}
+.card p {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+}
+.card-link {
+    color: #764ba2;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+/* ===== INFO BOXES ===== */
+.info-box,
+.warning-box,
+.stats-box {
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+}
+.info-box {
+    background-color: #e8f4fd;
+    border-left: 4px solid #3498db;
+}
+.warning-box {
+    background-color: #fff3cd;
+    border-left: 4px solid #f39c12;
+}
+.stats-box {
+    background-color: #e8f5e9;
+    border-left: 4px solid #27ae60;
+}
+.info-box h4,
+.warning-box h4,
+.stats-box h4 {
+    margin-bottom: 0.75rem;
+    color: #333;
+}
+/* ===== GRIDS ===== */
+.rights-grid,
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+.right-item,
+.tip-item {
+    background: #f8f9ff;
+    padding: 1.25rem;
+    border-radius: 10px;
+    border: 1px solid #e1e5eb;
+}
+.right-item h4,
+.tip-item h4 {
+    color: #667eea;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+.right-item p,
+.tip-item p {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 0;
+}
+/* ===== FOOTER ===== */
+footer {
+    background: #2d3748;
+    color: #a0aec0;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: auto;
+}
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+    
+    main {
+        padding: 1rem;
+    }
+    
+    section {
+        padding: 1.5rem;
+    }
+    
+    section h2 {
+        font-size: 1.5rem;
+    }
+}
